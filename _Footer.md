@@ -17,4 +17,4 @@ Thank you for visiting the DSD Wiki! We hope this documentation helps you get st
 
 ---
 
-**DSD** © 2024 by hyeongikas & Source-Dan respectively. Released under the [MIT License](https://github.com/hyeongikas/dsd/blob/main/LICENSE).
+**DSD** © 2024 by hyeongikas & Source-Dan respectively. Released under the [BSD 3-Clause License](https://github.com/hyeongikas/dsd/blob/main/LICENSE).
