@@ -144,7 +144,7 @@ Here are some planned features and improvements for DSD:
 
 ### License
 
-DSD is released under the MIT License. See the LICENSE file for more details.
+DSD is released under the BSD 3-Clause License. See the LICENSE file for more details.
 
 ---
 
